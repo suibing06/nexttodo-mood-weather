@@ -9,6 +9,7 @@
   "api": "1.3",
   "categories": ["view", "tool"],
   "icon": "icon.svg",
+  "screenshots": ["screenshots/01-page.jpg", "screenshots/02-onboard.jpg"],
   "screens": ["phone", "computer"],
   "permissions": ["read", "notify", "ai", "location"],
   "pages": [

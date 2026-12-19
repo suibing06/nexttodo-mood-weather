@@ -4,6 +4,12 @@
 
 Log a mood weather each day — marks go straight onto NextTodo's own calendar. A first-run guide sets how you're reminded, and a monthly AI report is a tap away. Six moods, an optional one-line diary. This is a mood journal, not a task reminder.
 
+| Mood Weather page | First-run guide |
+| :---: | :---: |
+| ![Mood Weather page: six moods, a one-line diary and this month's stats](screenshots/01-page.jpg) | ![The three-step first-run guide, step 1 "What it does"](screenshots/02-onboard.jpg) |
+
+Both are real NextTodo screenshots of the Chinese interface.
+
 ## Features
 
 - **Own calendar**: moods are written with `nt.marks` under dates on NextTodo's own calendar (≤4-character text, theme colours); dates are handled by the app. The last 30 days are synced on startup. No self-drawn calendar.

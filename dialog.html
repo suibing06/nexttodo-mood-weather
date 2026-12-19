@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  </head>
+  <body>
+    <main class="dialog-main">
+      <div id="moods" class="moods"></div>
+      <label class="field">
+        <span id="note-label" class="field-label"></span>
+        <textarea id="note" rows="2"></textarea>
+      </label>
+      <div class="day-row">
+        <span id="day-label" class="field-label"></span>
+        <button id="day" type="button" class="ghost-btn"></button>
+      </div>
+      <div class="actions">
+        <button id="cancel" type="button" class="ghost-btn"></button>
+        <nt-button id="log" variant="tonal"></nt-button>
+      </div>
+    </main>
+    <script type="module" src="./src/dialog.ts"></script>
+  </body>
+</html>

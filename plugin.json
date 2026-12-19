@@ -1,0 +1,26 @@
+{
+  "name": { "zh": "心情气象站", "en": "Mood Weather" },
+  "description": {
+    "zh": "把心情写在自带日历上，可配置触发提醒，月底出气象报告。",
+    "en": "Log moods on the calendar, set triggers, and get an AI monthly report."
+  },
+  "author": { "name": "suibing06", "url": "https://github.com/suibing06" },
+  "version": "1.0.0",
+  "api": "1.3",
+  "categories": ["view", "tool"],
+  "icon": "icon.svg",
+  "screens": ["phone", "computer"],
+  "permissions": ["read", "notify", "ai", "location"],
+  "pages": [
+    { "id": "mood", "title": { "zh": "心情气象站", "en": "Mood Weather" }, "icon": "icon.svg", "file": "index.html" }
+  ],
+  "menus": [
+    { "id": "quick-mood", "on": "task", "title": { "zh": "记心情", "en": "Log mood" }, "file": "menu.html" }
+  ],
+  "dialogs": [
+    { "id": "log-mood", "file": "dialog.html" },
+    { "id": "onboard", "file": "onboard.html" }
+  ],
+  "settings": "settings.html",
+  "background": "background.html"
+}

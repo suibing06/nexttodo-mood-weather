@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  </head>
+  <body>
+    <main class="dialog-main onboard">
+      <div class="steps"><span id="step1" class="dot on"></span><span id="step2" class="dot"></span><span id="step3" class="dot"></span></div>
+      <h2 id="ob-title" class="ob-title"></h2>
+      <p id="ob-body" class="ob-body"></p>
+      <div id="ob-choices" class="ob-choices"></div>
+      <label id="ob-time-row" class="field" hidden>
+        <span id="ob-time-label" class="field-label"></span>
+        <nt-time id="ob-time" value="21:00"></nt-time>
+      </label>
+      <div class="actions">
+        <button id="ob-skip" type="button" class="ghost-btn"></button>
+        <nt-button id="ob-next" variant="tonal"></nt-button>
+      </div>
+    </main>
+    <script type="module" src="./src/onboard.ts"></script>
+  </body>
+</html>
